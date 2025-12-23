@@ -1,0 +1,18 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "twf_tl:the_other",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/twf/tl/entity/the_other"
+			},
+			"geometry": {
+				"default": "geometry.twf_tl_the_other"
+			},
+			"render_controllers": ["controller.render.default"]
+		}
+	}
+}

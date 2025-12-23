@@ -1,0 +1,36 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.twf_tl_time_worm_pupal.idle": {
+			"loop": true,
+			"animation_length": 1.5,
+			"bones": {
+				"bone": {
+					"scale": "0.99+math.cos(query.life_time * 1031.4) * 0.005"
+				}
+			},
+			"particle_effects": {
+				"0.0": {
+					"effect": "glitter",
+					"bind_to_actor": false,
+					"locator": "locator"
+				},
+				"0.1": {
+					"effect": "glitter",
+					"bind_to_actor": false,
+					"locator": "locator"
+				},
+				"0.5": {
+					"effect": "glitter",
+					"bind_to_actor": false,
+					"locator": "locator"
+				},
+				"1.0": {
+					"effect": "glitter",
+					"bind_to_actor": false,
+					"locator": "locator"
+				}				
+			}
+		}
+	}
+}

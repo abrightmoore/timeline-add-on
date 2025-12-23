@@ -1,0 +1,35 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.twf_tl_time_snail.slide": {
+			"anim_time_update": "query.modified_distance_moved",
+			"loop": true,
+			"animation_length": 7.5,
+			"bones": {
+				"root": {
+					"rotation": [0, 0, "math.cos(query.life_time * 1031.4) * v.offset_angle"],
+					"scale": "v.snail_size"
+				},
+				"bone": {
+					"rotation": ["-math.cos(v.offset_angle + math.random(-5,5) * 1031.4) * v.offset_angle", "-math.cos(v.offset_angle + math.random(-5,5) * 1031.4) * v.offset_angle", "math.cos(v.offset_angle + math.random(-5,5) * 1031.4) * v.offset_angle"]
+				},
+				"bone2": {
+					"rotation": [0, "-math.cos(v.offset_angle + query.life_time * 1031.4) * v.offset_angle", 0]
+				},
+				"bone3": {
+					"rotation": ["-math.cos(v.offset_angle + query.life_time * 1031.4) * v.offset_angle", "-math.cos(v.offset_angle + query.life_time * 1031.4) * v.offset_angle", "math.cos(v.offset_angle + query.life_time * 1031.4) * v.offset_angle"]
+				},
+				"bone4": {
+					"rotation": ["-math.cos(v.offset_angle + query.life_time * 1031.4) * -v.offset_angle", "-math.cos(v.offset_angle + query.life_time * 1031.4) * -v.offset_angle", "math.cos(v.offset_angle + query.life_time * 1031.4) * -v.offset_angle"]
+				}
+			},
+			"particle_effects": {
+				"0.0": {
+					"effect": "glitter",
+					"bind_to_actor": false,
+					"locator": "locator"
+				}
+			}
+		}
+	}
+}

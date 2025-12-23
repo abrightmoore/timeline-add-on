@@ -1,0 +1,33 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "twf_tl:time_snail",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/twf/tl/entity/time_snail"
+			},
+			"geometry": {
+				"default": "geometry.twf_tl_time_snail"
+			},
+			"animations": {
+				"move": "animation.twf_tl_time_snail.slide"
+			},
+			"particle_effects": {
+				"glitter": "twf_tl:temporal_glitter"
+			},			
+            "scripts": {
+				"initialize" : [
+					"variable.offset_angle = Math.random(-5,5);",
+					"variable.snail_size = Math.random(0.4,1.2);"
+				],
+				"animate": [
+					"move"
+				]
+            },		
+			"render_controllers": ["controller.render.default"]
+		}
+	}
+}

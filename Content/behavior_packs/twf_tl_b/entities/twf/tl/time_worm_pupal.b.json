@@ -1,0 +1,48 @@
+{
+	"format_version": "1.16.100",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "twf_tl:time_worm_pupal",
+			"is_spawnable": false,
+			"is_summonable": true,
+			"is_experimental": false
+		},
+		"component_groups": {
+			"twf_tl:event_despawn": {
+				"minecraft:instant_despawn":{}
+			}
+		},	
+		"components": {
+			"minecraft:physics": {
+				"has_gravity": true,
+				"has_collision": true
+			},
+			"minecraft:pushable": {
+				"is_pushable": false
+			},
+			"minecraft:push_through": {
+				"value": 1
+			},
+			"minecraft:health": {
+				"value": 0.5,
+				"max": 0.5
+			},
+			"minecraft:loot": {
+				"table": "loot_tables/entities/twf/tl/time_worm_pupal.json"
+			}
+		},
+		"events": {
+			"minecraft:entity_spawned": {
+				"remove": {},
+				"add": {}
+			},
+			"twf_tl:despawn": {
+				"add": {
+					  "component_groups": [
+						"twf_tl:event_despawn"
+					]
+				}
+			}
+		}		
+	}
+}

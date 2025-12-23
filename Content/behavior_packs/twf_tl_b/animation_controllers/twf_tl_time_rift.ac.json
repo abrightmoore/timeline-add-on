@@ -1,0 +1,28 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.twf_tl_time_rift.life": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+                    "transitions": [
+                        {
+                            "despawn": "math.round(math.random(1, 5)) == 1"
+                        },
+						{
+							"default": "true"
+						}
+                    ]
+				},
+				"despawn": {
+                    "on_entry" : [
+                        "/event entity @s twf_tl:despawn"
+                    ],
+                    "transitions": [
+
+                    ]					
+				}
+			}
+		}
+	}
+}

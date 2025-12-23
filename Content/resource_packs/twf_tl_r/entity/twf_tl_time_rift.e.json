@@ -1,0 +1,29 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "twf_tl:time_rift",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/twf/tl/entity/time_rift"
+			},
+			"geometry": {
+				"default": "geometry.twf_tl_time_rift"
+			},
+			"render_controllers": ["controller.render.default"],
+			"particle_effects": {
+				"glitter": "twf_tl:temporal"
+			},
+			"animations": {
+				"idle": "animation.twf_tl_time_rift.idle"
+            },
+            "scripts": {
+				"animate": [
+					"idle"
+				]
+            }
+		}
+	}
+}

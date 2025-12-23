@@ -1,0 +1,112 @@
+{
+	"texture_data": {
+		"twf_tl:time_residue": {
+			"textures": "textures/twf/tl/items/time_residue_16.png"
+		},
+		"twf_tl:time_editor": {
+			"textures": "textures/twf/tl/items/time_editor_16.png"
+		},
+		"twf_tl:time_monitor": {
+			"textures": "textures/twf/tl/items/time_monitor_16.png"
+		},
+		"twf_tl:time_chord": {
+			"textures": "textures/twf/tl/items/time_chord_16.png"
+		},
+		"twf_tl:time_knot": {
+			"textures": "textures/twf/tl/items/time_knot_16.png"
+		},
+		"twf_tl:timeline_flower_cyan": {
+			"textures": "textures/twf/tl/items/timeblossom_cyan_16.png"
+		},
+		"twf_tl:timeline_flower_violet": {
+			"textures": "textures/twf/tl/items/timeblossom_violet_16.png"
+		},
+		"twf_tl:timeline_flower_indigo": {
+			"textures": "textures/twf/tl/items/timeblossom_indigo_16.png"
+		},
+		"twf_tl:timeline_flower_blue": {
+			"textures": "textures/twf/tl/items/timeblossom_blue_16.png"
+		},
+		"twf_tl:timeline_flower_green": {
+			"textures": "textures/twf/tl/items/timeblossom_green_16.png"
+		},
+		"twf_tl:timeline_flower_yellow": {
+			"textures": "textures/twf/tl/items/timeblossom_yellow_16.png"
+		},
+		"twf_tl:timeline_flower_orange": {
+			"textures": "textures/twf/tl/items/timeblossom_orange_16.png"
+		},
+		"twf_tl:timeline_flower_red": {
+			"textures": "textures/twf/tl/items/timeblossom_red_16.png"
+		},
+		"twf_tl:timeline_flower_brown": {
+			"textures": "textures/twf/tl/items/timeblossom_brown_16.png"
+		},
+		"twf_tl:timeline_flower_black": {
+			"textures": "textures/twf/tl/items/timeblossom_black_16.png"
+		},
+		"twf_tl:time_worm_ring": {
+			"textures": "textures/twf/tl/items/time_worm_ring_16.png"
+		},
+		"twf_tl:time_worm_adult": {
+			"textures": "textures/twf/tl/items/time_worm_adult_16.png"
+		},
+		"twf_tl:time_worm_pupal": {
+			"textures": "textures/twf/tl/items/time_worm_pupal_16.png"
+		},
+		"twf_tl:time_worm_advanced": {
+			"textures": "textures/twf/tl/items/time_worm_advanced_16.png"
+		},
+		"twf_tl:time_worm_juve": {
+			"textures": "textures/twf/tl/items/time_worm_juve_16.png"
+		},
+		"twf_tl:time_worm_larva": {
+			"textures": "textures/twf/tl/items/time_worm_larva_16.png"
+		},
+		"twf_tl:time_parasite_adult": {
+			"textures": "textures/twf/tl/items/time_parasite_adult_16.png"
+		},
+		"twf_tl:time_parasite_pupal": {
+			"textures": "textures/twf/tl/items/time_parasite_pupal_16.png"
+		},
+		"twf_tl:time_parasite_advanced": {
+			"textures": "textures/twf/tl/items/time_parasite_advanced_16.png"
+		},
+		"twf_tl:time_parasite_juve": {
+			"textures": "textures/twf/tl/items/time_parasite_juve_16.png"
+		},
+		"twf_tl:time_parasite_larva": {
+			"textures": "textures/twf/tl/items/time_parasite_larva_16.png"
+		},
+		"twf_tl:time_leach": {
+			"textures": "textures/twf/tl/items/time_leach_16.png"
+		},
+		"twf_tl:time_gem_violet": {
+			"textures": "textures/twf/tl/items/time_gem_violet_16.png"
+		},
+		"twf_tl:time_gem_indigo": {
+			"textures": "textures/twf/tl/items/time_gem_indigo_16.png"
+		},
+		"twf_tl:time_gem_blue": {
+			"textures": "textures/twf/tl/items/time_gem_blue_16.png"
+		},
+		"twf_tl:time_gem_green": {
+			"textures": "textures/twf/tl/items/time_gem_green_16.png"
+		},
+		"twf_tl:time_gem_yellow": {
+			"textures": "textures/twf/tl/items/time_gem_yellow_16.png"
+		},
+		"twf_tl:time_gem_orange": {
+			"textures": "textures/twf/tl/items/time_gem_orange_16.png"
+		},
+		"twf_tl:time_gem_red": {
+			"textures": "textures/twf/tl/items/time_gem_red_16.png"
+		},
+		"twf_tl:time_gem": {
+			"textures": "textures/twf/tl/items/time_gem_16.png"
+		},
+		"twf_tl:time_gem_black": {
+			"textures": "textures/twf/tl/items/time_gem_black_16.png"
+		}
+	}
+}

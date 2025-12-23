@@ -1,0 +1,21 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "twf_tl:temporal_bloom",
+			"materials": {
+				"default": "entity_beam_additive"
+			},
+			"textures": {
+				"default": "textures/twf/tl/items/timeblossom_yellow_16"
+			},
+			"geometry": {
+				"default": "geometry.twf_tl_temporal_bloom"
+			},
+			"render_controllers": ["controller.render.default"],
+			"spawn_egg": {
+				"texture": "twf_tl:time_gem"
+			}
+		}
+	}
+}

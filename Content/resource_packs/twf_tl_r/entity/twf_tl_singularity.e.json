@@ -1,0 +1,31 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "twf_tl:singularity",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/twf/tl/entity/singularity"
+			},
+			"geometry": {
+				"default": "geometry.twf_tl_singularity"
+			},
+			"particle_effects": {
+				"accretion": "twf_tl:accretion",
+				"near": "twf_tl:accretion_near",
+				"disc": "twf_tl:disc"
+			},
+			"animations": {
+				"idle": "animation.twf_tl_singularity.idle"
+            },
+            "scripts": {
+				"animate": [
+					"idle"
+				]
+            },			
+			"render_controllers": ["controller.render.default"]
+		}
+	}
+}

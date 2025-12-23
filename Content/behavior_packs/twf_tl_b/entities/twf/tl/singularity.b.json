@@ -1,0 +1,73 @@
+{
+	"format_version": "1.16.100",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "twf_tl:singularity",
+			"is_spawnable": false,
+			"is_summonable": true,
+			"is_experimental": false,
+			"animations": {
+                "life": "controller.animation.twf_tl_singularity.life"
+            },
+            "scripts": {
+				"animate": [ "life"	]
+            }
+		},
+		"components": {
+			"minecraft:physics": {
+				"has_gravity": false,
+				"has_collision": false
+			},
+			"minecraft:pushable": {
+				"is_pushable": false,
+				"is_pushable_by_piston": false
+			},
+			"minecraft:push_through": {
+				"value": 0.0
+			},
+			"minecraft:knockback_resistance": {
+			  "value": 1000
+			},
+			"minecraft:health": {
+				"value": 10000,
+				"max": 10000
+			},			
+            "minecraft:damage_sensor": {
+                "triggers": {
+                  "cause": "fall",
+                  "deals_damage": false
+                }
+            },
+			"minecraft:hurt_on_condition": {
+                "damage_conditions": [
+                ]
+			},
+			"minecraft:breathable": {
+                "total_supply": 1000,
+                "suffocate_time": 0
+			},			  
+            "minecraft:custom_hit_test": {
+                "hitboxes": [
+                    {
+                        "height": 0.0, 
+                        "width": 0.0
+                    }
+                ]
+            }
+		},
+		"component_groups" : {
+			"twf_tl:event_despawn": {
+				"minecraft:instant_despawn":{}
+			}
+		},
+		"events" : {
+			"twf_tl:despawn": {
+				"add": {
+					  "component_groups": [
+						"twf_tl:event_despawn"
+					]
+				}
+			}
+		}
+	}
+}

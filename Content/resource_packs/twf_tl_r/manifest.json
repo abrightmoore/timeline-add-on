@@ -1,0 +1,29 @@
+{
+	"dependencies": [
+		{
+			"uuid": "7f3cf25b-f611-98ba-293d-55d8efa0105c",
+			"version": [1, 0, 0]
+		}
+	],
+	"format_version": 2,
+	"header": {
+		"description": "pack.description",
+		"min_engine_version": [1, 21, 94],
+		"name": "pack.name",
+		"uuid": "58f28a8d-9d11-2aa2-f1c8-7e734e9c3f7c",
+		"version": [1, 0, 0]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "6bce531a-e37e-9671-5d0d-9dcc307d3b73",
+			"version": [1, 0, 0]
+		}
+	],
+	"metadata": {
+		"generated_with": {
+			"blockbench_entity_wizard": ["1.7.0", "1.8.2"],
+			"blockbench_block_wizard": ["1.5.2"]
+		}
+	}
+}

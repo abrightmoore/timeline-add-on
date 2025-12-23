@@ -1,0 +1,43 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.twf_tl_singularity",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 1.5,
+				"visible_bounds_offset": [0, 0.25, 0]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [0, 0, 0],
+					"locators": {
+						"locator": [0, 0, -6]
+					}
+				},
+				{
+					"name": "bone",
+					"parent": "root",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-4, -4, -4],
+							"size": [8, 8, 8],
+							"uv": {
+								"north": {"uv": [16, 12], "uv_size": [8, 8]},
+								"east": {"uv": [8, 12], "uv_size": [8, 8]},
+								"south": {"uv": [32, 12], "uv_size": [8, 8]},
+								"west": {"uv": [24, 12], "uv_size": [8, 8]},
+								"up": {"uv": [16, 4], "uv_size": [8, 8]},
+								"down": {"uv": [24, 12], "uv_size": [8, -8]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

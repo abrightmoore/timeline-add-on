@@ -1,0 +1,29 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "twf_tl:time_worm_pupal",
+			"materials": {
+				"default": "entity_beam_additive"
+			},
+			"textures": {
+				"default": "textures/twf/tl/entity/time_worm_pupal"
+			},
+			"geometry": {
+				"default": "geometry.twf_tl_time_worm_pupal"
+			},
+			"particle_effects": {
+				"glitter": "twf_tl:temporal_echo"
+			},					
+			"animations": {
+				"idle": "animation.twf_tl_time_worm_pupal.idle"
+			},
+			"scripts": {
+				"animate": [
+					"idle"
+				]
+            },			
+			"render_controllers": ["controller.render.default"]
+		}
+	}
+}

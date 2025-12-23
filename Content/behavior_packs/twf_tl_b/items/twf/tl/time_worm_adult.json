@@ -1,0 +1,25 @@
+{
+    "format_version": "1.20.50",
+    "minecraft:item": {
+        "description": {
+            "identifier": "twf_tl:time_worm_adult",
+            "menu_category": {
+                "category": "nature"
+            }
+        },
+        "components": {
+            "minecraft:max_stack_size": 64,
+            "minecraft:icon": {
+                "texture": "twf_tl:time_worm_adult"
+            },
+            "minecraft:durability": {
+                "max_durability": 8
+            },
+            "minecraft:tags": {
+                "tags": [
+                    "twf_tl:is_time_mob"
+                ]
+            }
+        }
+    }
+}

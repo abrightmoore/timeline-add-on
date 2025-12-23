@@ -1,0 +1,116 @@
+{
+  "sounds.twf.tl.sound1": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound1"
+    ]
+  },
+  "sounds.twf.tl.sound2": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound2"
+    ]
+  },
+  "sounds.twf.tl.sound3": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound3"
+    ]
+  },
+  "sounds.twf.tl.sound4": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound4"
+    ]
+  },
+  "sounds.twf.tl.sound5": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound5"
+    ]
+  },
+  "sounds.twf.tl.sound6": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound6"
+    ]
+  },
+  "sounds.twf.tl.sound7": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound7"
+    ]
+  },
+  "sounds.twf.tl.sound8": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound8"
+    ]
+  },
+  "sounds.twf.tl.sound9": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound9"
+    ]
+  },
+  "sounds.twf.tl.sound10": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound10"
+    ]
+  },
+  "sounds.twf.tl.sound11": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound11"
+    ]
+  },
+  "sounds.twf.tl.sound12": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound12"
+    ]
+  },
+  "sounds.twf.tl.sound13": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound13"
+    ]
+  },
+  "sounds.twf.tl.sound14": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound14"
+    ]
+  },
+  "sounds.twf.tl.sound15": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound15"
+    ]
+  },
+  "sounds.twf.tl.sound16": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound16"
+    ]
+  },
+  "sounds.twf.tl.sound17": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound17"
+    ]
+  },
+  "sounds.twf.tl.sound18": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/sound18"
+    ]
+  },
+  "sounds.twf.tl.fwoop1": {
+    "category": "ui",
+    "sounds": [
+      "sounds/twf/tl/fwoop1"
+    ]
+  } 
+}
